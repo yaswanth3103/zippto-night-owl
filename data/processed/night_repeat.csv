@@ -1,0 +1,9 @@
+city,experiment_group,night_customers,repeat_customers
+Gurugram,control,780,653.0
+Bengaluru,free_delivery,1548,1376.0
+Hyderabad,control,787,645.0
+Gurugram,free_delivery,803,706.0
+Bengaluru,control,1541,1279.0
+Hyderabad,free_delivery,773,676.0
+Mumbai,free_delivery,1418,1244.0
+Mumbai,control,1318,1108.0
