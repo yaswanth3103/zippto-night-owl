@@ -274,7 +274,7 @@ total_night_store_cost = (
 st.markdown("""
 <div class="glass-hero">
     <div class="hero-badge">India AI Open Round 2 · Data Analyst (Build)</div>
-    <h1 class="hero-title">🦉 Zippto Night Owl · Executive Control Tower</h1>
+   <h1 class="hero-title"><span style="-webkit-text-fill-color: initial; background: none;">🦉</span> Zippto Night Owl · Executive Control Tower</h1>
     <div class="hero-sub">
         Do midnight–4 AM orders make or lose money? Interactive unit economics, A/B novelty readout &amp; CFO profit-path simulator across 4 cities.
     </div>
